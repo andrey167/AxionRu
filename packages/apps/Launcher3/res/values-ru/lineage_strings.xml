@@ -44,6 +44,13 @@
     <string name="home_settings_about_contributor_rmp22" translatable="false">rmp22</string>
     <string name="home_settings_about_role_development">Разработка</string>
     <string name="home_settings_layout_category">Макет</string>
+    <string name="home_settings_dock_category">Док-панель</string>
+    <string name="home_show_dock_title">Показывать док-панель</string>
+    <string name="home_show_dock_summary">Отображать закреплённые приложения внизу рабочего стола</string>
+    <string name="home_dock_background_title">Фон док-панели</string>
+    <string name="home_dock_background_summary">Показывать панель-капсулу за приложениями док-панели</string>
+    <string name="home_dock_border_title">Контур док-панели</string>
+    <string name="home_dock_border_summary">Рисовать тонкую стеклянную рамку вокруг док-панели</string>
     <string name="home_settings_icons_category">Значки</string>
     <string name="icon_settings_title">Настройки значков</string>
     <string name="icon_settings_summary">Выбор пакетов значков и источников тематических иконок</string>
@@ -268,6 +275,8 @@
     <!-- Open keyboard -->
     <string name="drawer_open_keyboard_title">Свайп для запуска поиска</string>
     <string name="drawer_open_keyboard_summary">Открывать клавиатуру сразу при появлении меню приложений</string>
+    <string name="drawer_bottom_search_bar_title">Нижняя строка поиска</string>
+    <string name="drawer_bottom_search_bar_summary">Показывать строку поиска в меню приложений внизу</string>
 
     <!-- Sleep gesture -->
     <string name="pref_sleep_gesture_title">Двойной тап для сна</string>

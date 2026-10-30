@@ -2,6 +2,7 @@
 <resources>
     <!-- App Name -->
     <string name="app_name">Настройки Axion</string>
+    
     <!-- Common UI Elements -->
     <string name="back">Назад</string>
     <string name="cancel">Отмена</string>
@@ -24,6 +25,7 @@
     <string name="inactive">Неактивно</string>
     <string name="disabled">Отключено</string>
     <string name="custom">Пользовательский</string>
+    
     <!-- Navigation -->
     <string name="customize">Кастомизация</string>
     <string name="nav_customize">Кастомизация</string>
@@ -31,6 +33,7 @@
     <string name="nav_performance">Производительность</string>
     <string name="nav_multitasking">Многозадачность</string>
     <string name="personalizations">Персонализация</string>
+    
     <!-- Customize Screen -->
     <string name="themes">Темы</string>
     <string name="themes_subtitle">Иконки, формы &amp; другое</string>
@@ -42,6 +45,7 @@
     <string name="sound_subtitle">Громкость для каждого приложения</string>
     <string name="gestures">Жесты</string>
     <string name="gestures_subtitle">Встряхните тремя пальцами &amp; Doze импульс</string>
+    
     <!-- Lockscreen Features -->
     <string name="edge_light">Подсветка краёв</string>
     <string name="edge_light_description">Световые эффекты по краям экрана для уведомлений</string>
@@ -62,6 +66,7 @@
     <string name="selected">Выбрано</string>
     <string name="select_uppercase">Выбрать</string>
     <string name="select_item">Выберите элемент</string>
+   
     <!-- Media Art -->
     <string name="media_art">Медиа арт</string>
     <string name="media_art_description">Обложка альбома на экране блокировки при воспроизведении</string>
@@ -74,6 +79,7 @@
     <string name="art_style_summary">Выберите, как обложка альбома отображается на экране блокировки</string>
     <string name="art_style_blur">Размытие фона</string>
     <string name="art_style_concept">Карточка искусства</string>
+    
     <!-- Pulse Visualizer -->
     <string name="pulse_visualizer">Визуализатор Pulse</string>
     <string name="pulse_visualizer_description">Аудио визуализатор на экране блокировки и ambient display</string>
@@ -96,6 +102,7 @@
     <string name="bar_count_summary">Количество полос визуализации</string>
     <string name="rounded_bars">Закруглённые полосы</string>
     <string name="rounded_bars_summary">Использовать закругленные углы для полос</string>
+    
     <!-- Always On Display -->
     <string name="always_on_display">Постоянный экран</string>
     <string name="always_on_display_description">Управление расписанием AOD и поведением при выключении экрана</string>
@@ -123,6 +130,7 @@
     <string name="seconds_short">с</string>
     <string name="screen_off_animation">Анимация выключения экрана</string>
     <string name="screen_off_animation_summary">Анимация перехода на AOD</string>
+    
     <!-- UI Features -->
     <string name="user_interface">Пользовательский интерфейс</string>
     <string name="quick_settings">Быстрые настройки</string>
@@ -141,11 +149,13 @@
     <string name="status_bar_icons">Иконки строки состояния</string>
     <string name="status_bar_tuner">Настройка строки состояния</string>
     <string name="status_bar_tuner_summary">Показать или скрыть иконки строки состояния</string>
+    
     <!-- Sound Features -->
     <string name="per_app_volume">Громкость для каждого приложения</string>
     <string name="per_app_volume_summary">Управление громкостью отдельно для каждого приложения</string>
     <string name="multi_audio_focus">Одновременное воспроизведение звука</string>
     <string name="multi_audio_focus_summary">Разрешить нескольким приложениям воспроизводить аудио одновременно</string>
+    
     <!-- Gestures -->
     <string name="shake_gestures">Жесты встряхивания</string>
     <string name="enable_shake_gestures">Включить жесты встряхивания</string>
@@ -162,6 +172,7 @@
     <string name="three_finger_long_press_summary">Коснитесь и удерживайте три пальца на экране, чтобы сделать скриншот выбранной области</string>
     <string name="disable_button_screenshot">Отключить скриншот кнопками</string>
     <string name="disable_button_screenshot_summary">Отключить комбинацию кнопок питания + громкость вниз</string>
+    
     <!-- Doze Pulse -->
     <string name="doze_pulse_gestures">Doze-пульсация</string>
     <string name="doze_pulse_gestures_summary">Пульсирующий экран вместо пробуждения</string>
@@ -175,6 +186,7 @@
     <string name="doze_pulse_pickup_summary">Пульсирующий экран вместо пробуждения</string>
     <string name="doze_pulse_side_fps">Боковой отпечаток пальца для пульсации</string>
     <string name="doze_pulse_side_fps_summary">Пульсирующий экран при нажатии отпечатка пальца вместо пробуждения</string>
+    
     <!-- Gesture Actions -->
     <string name="gesture_action_nothing">Ничего</string>
     <string name="gesture_action_menu">Меню</string>
@@ -196,8 +208,10 @@
     <string name="gesture_action_notifications_panel">Панель уведомлений</string>
     <string name="gesture_action_expand_qs">Развернуть панель QS</string>
     <string name="gesture_action_ringer_modes">Режимы звонка</string>
+    
     <!-- Dashboard -->
     <string name="features">Особенности</string>
+    
     <!-- Essentials Screen -->
     <string name="essentials">Основное</string>
     <string name="essentials_summary">Уведомления, игры &amp; безопасность</string>
@@ -206,6 +220,7 @@
     <string name="quicklook_settings_summary">Суммировать то, что появится в быстром режиме</string>
     <string name="gaming">Игры</string>
     <string name="security">Безопасность</string>
+   
     <!-- Essential Apps -->
     <string name="selected_apps">Выбранные приложения</string>
     <string name="selected_apps_description">Отфильтруйте важное. Эти приложения группируются вверху.</string>
@@ -214,17 +229,21 @@
     <string name="add_app">Добавить приложение</string>
     <string name="select_essential_apps">Выбрать важные приложения</string>
     <string name="select_apps">Выбрать приложения</string>
+    
     <!-- App Picker -->
     <string name="loading_apps">Загрузка приложений...</string>
     <string name="search_apps">Поиск приложений...</string>
     <string name="show_system_apps">Показать системные приложения</string>
     <string name="selected_count">Выбрано: %1$d</string>
+   
     <!-- GameSpace -->
     <string name="gamespace">Игровое пространство</string>
     <string name="gamespace_summary">Оптимизация игрового опыта с функциями GameSpace</string>
+   
     <!-- AxDiagnostics -->
     <string name="diagnostics">Диагностика</string>
     <string name="diagnostics_summary">Информация о системе и аппаратная диагностика</string>
+    
     <!-- App Spoofing -->
     <string name="game_spoofing">Подмена приложения</string>
     <string name="game_spoofing_summary">Подмена свойств устройства для определенных приложений</string>
@@ -252,6 +271,7 @@
     <string name="preset_saved">Профиль сохранен</string>
     <string name="edit_app">Изменить %1$s</string>
     <string name="add_app_title">Добавить приложение</string>
+    
     <!-- Device Profiles -->
     <string name="device_rog_phone_8_pro">ROG Phone 8 Pro</string>
     <string name="device_galaxy_s24_ultra">Galaxy S24 Ultra</string>
@@ -259,6 +279,7 @@
     <string name="device_oneplus_9_pro">OnePlus 9 Pro</string>
     <string name="device_black_shark_4">Black Shark 4</string>
     <string name="device_lenovo_y700">Lenovo Y700</string>
+    
     <!-- Security Features -->
     <string name="custom_rom_hide">Пользовательские ROM скрытие</string>
     <string name="custom_rom_hide_summary">Управление списком разрешенных приложений для пользовательского скрытия ROM</string>
@@ -294,6 +315,8 @@
     <string name="target_mode_auto">Авто</string>
     <string name="target_mode_leaf_hack">Leaf ?</string>
     <string name="target_mode_cert_gen">Gen !</string>
+    <string name="auto_select">Автовыбор</string>
+    
     <!-- Play Integrity Fix -->
     <string name="play_integrity_fix">Исправление Play Integrity</string>
     <string name="play_integrity_fix_summary">Настройка подмены отпечатка сборки</string>
@@ -301,6 +324,14 @@
     <string name="active_config">Активно: %1$s</string>
     <string name="no_config_loaded">Конфигурация не загружена</string>
     <string name="fetch_pixel_beta">Получить Pixel Beta</string>
+    <string name="fetch_pixel_beta_series">Получить Pixel Beta · %1$s</string>
+    <string name="select_pixel_series">Выбрать серию Pixel</string>
+    <string name="pixel_series_all">Все (случайно)</string>
+    <string name="pixel_series_6">Серия Pixel 6</string>
+    <string name="pixel_series_7">Серия Pixel 7</string>
+    <string name="pixel_series_8">Серия Pixel 8</string>
+    <string name="pixel_series_9">Серия Pixel 9</string>
+    <string name="pixel_series_10">Серия Pixel 10</string>
     <string name="fetching">Получение…</string>
     <string name="fetched_model">Получено: %1$s</string>
     <string name="failed_message">Ошибка: %1$s</string>
@@ -319,12 +350,35 @@
     <string name="active_in_use">Активно - Используется</string>
     <string name="available_overridden">Доступно - Переопределено более высоким приоритетом</string>
     <string name="not_configured">Не настроено</string>
+    <string name="pif_flags_title">Параметры спуфинга</string>
+    <string name="pif_flag_spoof_build_title">Подмена полей Build</string>
+    <string name="pif_flag_spoof_build_summary">Применять поля Build из конфига для DroidGuard</string>
+    <string name="pif_flag_spoof_props_title">Подмена системных свойств</string>
+    <string name="pif_flag_spoof_props_summary">Переопределять fingerprint, патч безопасности и другие свойства ro.* для DroidGuard</string>
+    <string name="pif_flag_spoof_provider_title">Подмена провайдера keystore</string>
+    <string name="pif_flag_spoof_provider_summary">Запрещать DroidGuard чтение сертификатов аттестации ключей. Обычно выключено при установленном валидном keybox</string>
+    <string name="pif_flag_spoof_signature_title">Подмена подписи прошивки</string>
+    <string name="pif_flag_spoof_signature_summary">Передавать стоковую подпись платформы для пакета android</string>
+    <string name="pif_flag_spoof_vending_build_title">Подмена сборки Play Маркета</string>
+    <string name="pif_flag_spoof_vending_build_summary">Применять поля Build из конфига для Play Маркета</string>
+    <string name="pif_flag_spoof_vending_sdk_title">Подмена уровня SDK для Play Маркета</string>
+    <string name="pif_flag_spoof_vending_sdk_summary">Передавать Play Маркету SDK 32. Используется только при выключенной подмене сборки Play Маркета</string>
+    <string name="pif_flag_debug_title">Отладочные логи</string>
+    <string name="pif_flag_debug_summary">Записывать каждое подменённое поле в logcat</string>
+    <string name="pif_flag_verbose_logs_title">Подробные логи</string>
+    <string name="pif_verbose_logs_off">Выкл.</string>
+    <string name="pif_verbose_logs_basic">Базовые</string>
+    <string name="pif_verbose_logs_detailed">Подробные</string>
+    <string name="pif_verbose_logs_full">Полные</string>
+    
     <!-- Security - Window Secure -->
     <string name="ignore_window_secure">Игнорировать защиту окна</string>
     <string name="ignore_window_secure_summary">Разрешить скриншоты и запись экрана во всех приложениях</string>
+    
     <!-- No storage restrict -->
     <string name="no_storage_restrict_title">Убрать ограничения хранилища</string>
     <string name="no_storage_restrict_summary">Убрать ограничение на выбор папок через Storage Access Framework. Это может быть удобно в некоторых случаях, но может привести к утечке конфиденциальной информации.</string>
+    
     <!-- Performance Screen -->
     <string name="performance">Производительность</string>
     <string name="performance_summary">Ускорение ЦП, контроль частоты &amp; GPU</string>
@@ -340,7 +394,7 @@
     <string name="app_optimization_no_apps_summary">Все приложения уже оптимизированы</string>
     <string name="app_optimization_pending_apps">Приложений для оптимизации: %1$d</string>
     <string name="background_manager">Менеджер фона</string>
-    <string name="background_manager_summary">Manage app freezing, keep-alive, and background start limits</string>
+    <string name="background_manager_summary">Управление заморозкой приложений, удержанием в фоне и ограничениями фонового запуска</string>
     <string name="kernel_manager">Менеджер ядра</string>
     <string name="kernel_manager_summary">Настроить лимиты частоты CPU и GPU</string>
     <string name="ram_plus">RAM Plus</string>
@@ -381,6 +435,7 @@
     <string name="frequency_control">Управление частотами</string>
     <string name="boost_active">Ускорение активно</string>
     <string name="boost_disabled">Ускорение отключено</string>
+    
     <!-- CPU Clusters -->
     <string name="little_cluster">Малый кластер</string>
     <string name="big_cluster">Большой кластер</string>
@@ -388,22 +443,27 @@
     <string name="prime_cluster">Главный кластер</string>
     <string name="minimum_frequency">Минимальная частота</string>
     <string name="maximum_frequency">Максимальная частота</string>
+
     <!-- GPU -->
     <string name="gpu">GPU</string>
     <string name="graphics_performance">Графическая производительность</string>
     <string name="cpu_governor">Регулятор ЦП</string>
+
     <!-- Performance Formats -->
     <string name="mhz_format">%1$d МГц</string>
+
     <!-- Quick Settings Tile -->
     <string name="qs_tile_pc_mode">Режим компьютера</string>
     <string name="qs_tile_on">Включены</string>
     <string name="qs_tile_off">Отключены</string>
+    
     <!-- Multitasking Screen -->
     <string name="multitasking">Многозадачность</string>
     <string name="multitasking_summary">Боковая панель &amp; режим ПК</string>
     <string name="edge_features">Функции края</string>
     <string name="sidebar">Боковая панель</string>
     <string name="sidebar_summary">Быстрый доступ к любимым приложениям с края экрана</string>
+
     <!-- Dual Apps Screen -->
     <string name="dual_apps">Двойные приложения</string>
     <string name="dual_apps_summary">Клонирование приложений для использования нескольких аккаунтов одновременно</string>
@@ -417,6 +477,7 @@
     <string name="dual_apps_clear_all">Очистить двойное пространство</string>
     <string name="dual_apps_creating">Настройка двойного пространства…</string>
     <string name="dual_apps_search_hint">Поиск приложений</string>
+
     <!-- PC Mode Settings -->
     <string name="pc_mode">Режим компьютера</string>
     <string name="pc_mode_settings">Настройки режима ПК</string>
@@ -433,6 +494,7 @@
     <string name="pref_pc_mode_screen_off_summary">Выключить экран устройства, когда режим ПК активен на внешнем дисплее</string>
     <string name="pref_pc_mode_secondary_only_title">Только дополнительный экран</string>
     <string name="pref_pc_mode_secondary_only_summary">Запустить режим ПК только на внешнем дисплее без изменения главного дисплея</string>
+
     <!-- Resolution Settings -->
     <string name="pref_pc_mode_density_title">Плотность интерфейса</string>
     <string name="pref_pc_mode_density_summary">Настройка пользовательского интерфейса для режима ПК</string>
@@ -450,6 +512,7 @@
     <string name="action_apply">Применить</string>
     <string name="action_cancel">Отмена</string>
     <string name="action_reset_default">Восстановить значения по умолчанию</string>
+
     <!-- Dynamic Bar -->
     <string name="dynamic_bar">Динамическая панель</string>
     <string name="dynamic_bar_summary">Умная фишка строки состояния для живых событий</string>
@@ -508,16 +571,17 @@
     <string name="dynamic_bar_guide_keyguard_title">Индикатор на экране блокировки</string>
     <string name="dynamic_bar_footer_title">О Динамической панели</string>
     <string name="dynamic_bar_footer_body">Динамическая панель преобразовывает строку состояния в живую активность узла. Таймеры, средства массовой информации, записи и системные события прямо там, где они вам нужны, затенение уведомлений не требуется.\n\nКаждый тип события имеет свой акцентированный цвет и расширенную карту с быстрыми действиями.</string>
+    
     <!-- Routines -->
-    <string name="routines">Операции</string>
-    <string name="routines_summary">Автоматизировать задачи с триггерами и действиями</string>
-    <string name="routines_enabled">Включить процедуру</string>
-    <string name="routines_enabled_summary">Разрешить автозапуск</string>
-    <string name="routines_create">Создать процедуру</string>
-    <string name="routines_edit">Изменить процедуру</string>
-    <string name="routines_duplicate">Дублировать программу</string>
-    <string name="routines_duplicate_name">Копирование %1$s</string>
-    <string name="routines_name">Название процедуры</string>
+    <string name="routines">Сценарии</string>
+    <string name="routines_summary">Автоматизация задач с помощью триггеров и действий</string>
+    <string name="routines_enabled">Включить сценарии</string>
+    <string name="routines_enabled_summary">Разрешить автоматический запуск сценариев</string>
+    <string name="routines_create">Создать сценарий</string>
+    <string name="routines_edit">Изменить сценарий</string>
+    <string name="routines_duplicate">Создать копию сценария</string>
+    <string name="routines_duplicate_name">%1$s (копия)</string>
+    <string name="routines_name">Название сценария</string>
     <string name="routines_triggers">Триггеры</string>
     <string name="routines_conditions">Условия</string>
     <string name="routines_actions">Действия</string>
@@ -526,203 +590,208 @@
     <string name="routines_add_action">Добавить действие</string>
     <string name="routines_select_trigger">Выберите триггер</string>
     <string name="routines_select_action">Выберите действие</string>
-    <string name="routines_select_condition">Выбор условия</string>
-    <string name="routines_no_routines">Ещё нет процедур</string>
-    <string name="routines_no_routines_desc">Создайте свою первую процедуру автоматизации</string>
+    <string name="routines_select_condition">Выберите условие</string>
+    <string name="routines_no_routines">Сценариев пока нет</string>
+    <string name="routines_no_routines_desc">Создайте свой первый сценарий автоматизации</string>
     <string name="routines_backup_restore">Резервное копирование и восстановление</string>
-    <string name="routines_import">Импортировать</string>
-    <string name="routines_import_summary">Восстановить из резервной копии JSON</string>
-    <string name="routines_export">Экспорт</string>
-    <string name="routines_export_summary">Сохранить текущие пресеты в резервную копию JSON</string>
-    <string name="routines_export_empty_summary">Создайте пресет перед экспортом резервной копии</string>
-    <string name="routines_import_failed">Не удалось импортировать пресеты</string>
-    <string name="routines_export_failed">Не удалось экспортировать пресеты</string>
-    <string name="routines_delete_title">Удалить процедуру?</string>
-    <string name="routines_delete_message">Эта программа будет удалена навсегда.</string>
-    <string name="routines_optional">необязательный</string>
+    <string name="routines_import">Импортировать сценарии</string>
+    <string name="routines_import_summary">Восстановить сценарии из резервной копии JSON</string>
+    <string name="routines_export">Экспортировать сценарии</string>
+    <string name="routines_export_summary">Сохранить текущие сценарии в резервную копию JSON</string>
+    <string name="routines_export_empty_summary">Создайте сценарий перед экспортом резервной копии</string>
+    <string name="routines_import_failed">Не удалось импортировать сценарии</string>
+    <string name="routines_export_failed">Не удалось экспортировать сценарии</string>
+    <string name="routines_delete_title">Удалить сценарий?</string>
+    <string name="routines_delete_message">Этот сценарий будет удалён без возможности восстановления.</string>
+    <string name="routines_optional">необязательно</string>
     <string name="routines_minutes">Минуты</string>
     <string name="routines_seconds">Секунды</string>
-    <string name="routines_above">Сверху</string>
-    <string name="routines_below">Снизу</string>
+    <string name="routines_above">Выше</string>
+    <string name="routines_below">Ниже</string>
     <string name="routines_silent">Без звука</string>
     <string name="routines_vibrate">Вибрация</string>
-    <string name="routines_normal">Нормальный</string>
+    <string name="routines_normal">Обычный</string>
     <string name="routines_next">Далее</string>
-    <string name="routines_ssid_hint">Имя сети WiFi (необязательно)</string>
+    <string name="routines_ssid_hint">Имя сети Wi-Fi (необязательно)</string>
     <string name="routines_device_hint">Адрес устройства (необязательно)</string>
-    <string name="routines_broadcast_hint">Действие интента (например, android.intent.action.MAIN)</string>
-    <string name="routines_intent_mode_broadcast">Отправить</string>
-    <string name="routines_intent_mode_service">Сервис</string>
-    <string name="routines_intent_mode_fg_service">Служба FG</string>
-    <string name="routines_intent_component_package">Пакет компонентов (опционально)</string>
-    <string name="routines_intent_component_class">Класс компонента (опционально)</string>
-    <string name="routines_intent_extras_label">Дополнительно</string>
-    <string name="routines_intent_extras_add">Добавить дополнение</string>
+    <string name="routines_broadcast_hint">Действие Intent (например, android.intent.action.MAIN)</string>
+    <string name="routines_intent_mode_broadcast">Broadcast</string>
+    <string name="routines_intent_mode_service">Service</string>
+    <string name="routines_intent_mode_fg_service">FG Service</string>
+    <string name="routines_intent_component_package">Пакет компонента (необязательно)</string>
+    <string name="routines_intent_component_class">Класс компонента (необязательно)</string>
+    <string name="routines_intent_extras_label">Доп. параметры</string>
+    <string name="routines_intent_extras_add">Добавить параметр</string>
     <string name="routines_intent_extras_key">Ключ</string>
     <string name="routines_intent_extras_value">Значение</string>
     <string name="routines_move_up">Переместить вверх</string>
-    <string name="routines_move_down">Переместить ниже</string>
+    <string name="routines_move_down">Переместить вниз</string>
     <string name="routines_notif_title_hint">Заголовок уведомления</string>
     <string name="routines_notif_text_hint">Текст уведомления</string>
-    <string name="routines_setting_key_hint">Установка ключа</string>
-    <string name="routines_setting_value_hint">Настроить значения</string>
+    <string name="routines_setting_key_hint">Ключ настройки</string>
+    <string name="routines_setting_value_hint">Значение настройки</string>
     <string name="routines_time_of_day">Расписание</string>
     <string name="routines_schedule_hint">Задайте время и дни повтора</string>
-    <string name="routines_interval">Период</string>
-    <string name="routines_charging">Идет зарядка</string>
-    <string name="routines_charging_starts">Зарядка началась</string>
-    <string name="routines_charging_stops">Зарядка остановлена</string>
-    <string name="routines_battery_level">Уровень заряда батареи</string>
+    <string name="routines_interval">Интервал</string>
+    <string name="routines_charging">Зарядка</string>
+    <string name="routines_charging_starts">Начинается зарядка</string>
+    <string name="routines_charging_stops">Зарядка прекращается</string>
+    <string name="routines_battery_level">Уровень заряда</string>
     <string name="routines_wifi">Wi-Fi</string>
     <string name="routines_bluetooth">Bluetooth</string>
     <string name="routines_connected">Подключено</string>
     <string name="routines_screen">Экран</string>
-    <string name="routines_screen_on">Включение экрана</string>
-    <string name="routines_screen_off">Выключение экрана</string>
+    <string name="routines_screen_on">Экран включается</string>
+    <string name="routines_screen_off">Экран выключается</string>
     <string name="routines_feature_state">Состояние функции</string>
     <string name="routines_headphones">Наушники</string>
     <string name="routines_headphones_connected">Наушники подключены</string>
     <string name="routines_headphones_disconnected">Наушники отключены</string>
-    <string name="routines_ringer_mode">Звонок</string>
+    <string name="routines_ringer_mode">Режим звонка</string>
     <string name="routines_incoming_call">Входящий вызов</string>
-    <string name="routines_sms_message">SMS сообщение </string>
+    <string name="routines_sms_message">SMS-сообщение</string>
     <string name="routines_app_launch">Запуск приложения</string>
-    <string name="routines_app_close">Закрыть приложение</string>
+    <string name="routines_app_close">Закрытие приложения</string>
     <string name="routines_set_feature">Задать функцию</string>
     <string name="routines_toggle_feature">Переключить функцию</string>
     <string name="routines_set_volume">Задать громкость</string>
-    <string name="routines_set_brightness">Настройка яркости</string>
+    <string name="routines_set_brightness">Задать яркость</string>
     <string name="routines_set_ringer_mode">Задать режим звонка</string>
     <string name="routines_launch_app">Запустить приложение</string>
-    <string name="routines_launch_app_freeform">Запустить приложение в свободном окне</string>
-    <string name="routines_launch_app_bubble">Запустить приложение в плавающем окне</string>
-    <string name="routines_send_broadcast">Отправить трансляцию</string>
-    <string name="routines_show_notification">Показывать уведомления</string>
+    <string name="routines_launch_app_freeform">Запустить приложение в оконном режиме</string>
+    <string name="routines_launch_app_bubble">Запустить приложение в пузыре</string>
+    <string name="routines_send_broadcast">Отправить Broadcast</string>
+    <string name="routines_show_notification">Показать уведомление</string>
     <string name="routines_delay">Задержка</string>
-    <string name="routines_set_setting">Установить настройки</string>
+    <string name="routines_set_setting">Изменить настройку</string>
     <string name="routines_stream_media">Медиа</string>
-    <string name="routines_stream_ring">Звук</string>
+    <string name="routines_stream_ring">Звонок</string>
     <string name="routines_stream_notification">Уведомления</string>
     <string name="routines_stream_alarm">Будильник</string>
     <string name="routines_stream_system">Система</string>
-    <string name="routines_volume_action_summary">%1$s громкость %2$d%%</string>
+    <string name="routines_volume_action_summary">Громкость «%1$s»: %2$d%%</string>
     <string name="routines_start_time">Время начала</string>
     <string name="routines_end_time">Время окончания</string>
     <string name="routines_time_range">Диапазон времени</string>
     <string name="routines_day_of_week">Дни недели</string>
-    <string name="routines_battery_range">Диапазон батареи</string>
-    <string name="routines_wifi_connected">WiFi подключен</string>
-    <string name="routines_bluetooth_connected">Bluetooth подключён</string>
-    <string name="routines_screen_on_condition">Включить экран</string>
+    <string name="routines_battery_range">Диапазон заряда</string>
+    <string name="routines_wifi_connected">Подключён Wi-Fi</string>
+    <string name="routines_bluetooth_connected">Подключён Bluetooth</string>
+    <string name="routines_screen_on_condition">Экран включён</string>
     <string name="routines_feature_active">Функция активна</string>
     <string name="routines_while_charging">Во время зарядки</string>
-    <string name="routines_while_not_charging">Пока не заряжается</string>
-    <string name="routines_screen_is_on">Экран включён </string>
-    <string name="routines_screen_is_off">Экран выключен</string>
-    <string name="routines_sensor_privacy">Приватность датчика</string>
+    <string name="routines_while_not_charging">Без зарядки</string>
+    <string name="routines_screen_is_on">Экран включён</string>
+    <string name="routines_screen_is_off">Экран выключён</string>
+    <string name="routines_sensor_privacy">Приватность датчиков</string>
     <string name="routines_camera_blocked">Камера заблокирована</string>
     <string name="routines_camera_unblocked">Камера разблокирована</string>
     <string name="routines_mic_blocked">Микрофон заблокирован</string>
     <string name="routines_mic_unblocked">Микрофон разблокирован</string>
-    <string name="routines_set_sensor_privacy">Установить приватность датчика</string>
-    <string name="routines_sensor_blocked">Сенсор заблокирован</string>
-    <string name="routines_location">Расположение</string>
-    <string name="routines_phone_number_hint">Hомер телефона</string>
-    <string name="routines_phone_numbers_hint">Номер телефона, разделенные запятыми</string>
-    <string name="routines_phone_numbers_optional_summary">Оставьте пустым для запуска при вызове от любого абонента</string>
+    <string name="routines_set_sensor_privacy">Настроить приватность датчиков</string>
+    <string name="routines_sensor_blocked">Датчик заблокирован</string>
+    <string name="routines_location">Местоположение</string>
+    <string name="routines_phone_number_hint">Номер телефона</string>
+    <string name="routines_phone_numbers_hint">Номера телефонов через запятую</string>
+    <string name="routines_phone_numbers_optional_summary">Оставьте пустым, чтобы срабатывало для любого звонящего.</string>
     <string name="routines_sms_phrase_hint">Точная фраза</string>
-    <string name="routines_sms_senders_hint">Номера телефонов отправителей, разделенные запятыми</string>
-    <string name="routines_sms_senders_optional_summary">Оставьте пустым для запуска при сообщении от любого отправителя</string>
+    <string name="routines_sms_senders_hint">Номера отправителей через запятую</string>
+    <string name="routines_sms_senders_optional_summary">Оставьте пустым, чтобы срабатывало для любого отправителя.</string>
     <string name="routines_incoming_call_any_summary">Входящий вызов</string>
     <string name="routines_incoming_call_numbers_summary">Входящий вызов от %1$s</string>
     <string name="routines_sms_message_summary">SMS содержит %1$s</string>
-    <string name="routines_send_location_sms">Отправить местоположение SMS</string>
-    <string name="routines_send_location_sms_target_summary">Оставьте пустым для ответа на вызвавшее событие SMS или вызов</string>
-    <string name="routines_send_location_sms_summary">Ответить с текущим местоположением</string>
-    <string name="routines_send_location_sms_number_summary">Отправить текущее местоположение %1$s</string>
-    <string name="routines_location_enter">Войти в область</string>
-    <string name="routines_location_exit">Покинуть область</string>
+    <string name="routines_send_location_sms">Отправить SMS с геопозицией</string>
+    <string name="routines_send_location_sms_target_summary">Оставьте пустым, чтобы ответить на вызвавший SMS или звонок.</string>
+    <string name="routines_send_location_sms_summary">Ответить текущим местоположением</string>
+    <string name="routines_send_location_sms_number_summary">Отправить текущее местоположение на %1$s</string>
+    <string name="routines_location_enter">Вход в зону</string>
+    <string name="routines_location_exit">Выход из зоны</string>
     <string name="routines_latitude_hint">Широта</string>
     <string name="routines_longitude_hint">Долгота</string>
-    <string name="routines_radius_hint">Радиус (в метрах)</string>
-    <string name="routines_location_near">Расположение рядом</string>
+    <string name="routines_radius_hint">Радиус (метры)</string>
+    <string name="routines_location_near">Рядом с местом</string>
     <string name="routines_sensor_camera">Камера</string>
     <string name="routines_sensor_microphone">Микрофон</string>
     <string name="routines_nfc_tag">NFC-метка</string>
-    <string name="routines_nfc_tag_id_hint">Tag ID / UID (e.g. 04:A1:B2:C3:D4)</string>
-    <string name="routines_nfc_tag_name_hint">Имя тега (например Bedside)</string>
-    <string name="routines_nfc_scan_button">Метка сканирования</string>
-    <string name="routines_nfc_scanning_status">Сканирование… Приложите NFC-метку к задней панели телефона.</string>
-    <string name="routines_nfc_scan_success">Отсканированный тег: %1$s</string>
-    <string name="routines_nfc_disabled">NFC отключен. Пожалуйста, включите его в настройках.</string>
+    <string name="routines_nfc_tag_id_hint">ID / UID метки (напр., 04:A1:B2:C3:D4)</string>
+    <string name="routines_nfc_tag_name_hint">Имя метки (напр., У кровати)</string>
+    <string name="routines_nfc_scan_button">Сканировать метку</string>
+    <string name="routines_nfc_scanning_status">Сканирование… Поднесите NFC-метку к задней панели телефона.</string>
+    <string name="routines_nfc_scan_success">Метка отсканирована: %1$s</string>
+    <string name="routines_nfc_disabled">NFC отключён. Включите его в настройках.</string>
     <string name="routines_block">Заблокировать</string>
     <string name="routines_unblock">Разблокировать</string>
     <string name="routines_play_sound">Воспроизвести звук</string>
-    <string name="routines_ssid_pattern_hint">SSID regex pattern (optional)</string>
-    <string name="routines_captive_portal">Captive Portal</string>
-    <string name="routines_captive_portal_detected">Portal detected</string>
-    <string name="routines_captive_portal_cleared">Portal cleared</string>
+    <string name="routines_ssid_pattern_hint">Регулярное выражение SSID (необязательно)</string>
+    <string name="routines_captive_portal">Captive-портал</string>
+    <string name="routines_captive_portal_detected">Портал обнаружен</string>
+    <string name="routines_captive_portal_cleared">Портал очищен</string>
     <string name="routines_ip_address">IP-адрес</string>
-    <string name="routines_cidr_hint">CIDR (e.g. 192.168.1.0/24)</string>
-    <string name="routines_http_request">HTTP Request</string>
+    <string name="routines_cidr_hint">CIDR (напр., 192.168.1.0/24)</string>
+    <string name="routines_http_request">HTTP-запрос</string>
     <string name="routines_url_hint">URL</string>
-    <string name="routines_body_hint">Request body (optional)</string>
-    <string name="routines_timeout_hint">Таймаут (секунды)</string>
-    <string name="routines_ip_use_regex">Match by regex</string>
-    <string name="routines_ip_regex_hint">Regex (e.g. ^192\\.168\\.)</string>
-    <string name="routines_http_ignore_ssl">_Игнорировать ошибки сертификатов SSL</string>
-    <string name="routines_http_require_validated">Require validated internet</string>
-    <string name="routines_http_require_validated_summary">Отключите для разрешения входа в сети с авторизацией (captive portal)</string>
+    <string name="routines_body_hint">Тело запроса (необязательно)</string>
+    <string name="routines_timeout_hint">Тайм-аут (секунды)</string>
+    <string name="routines_ip_use_regex">Сопоставление по регулярному выражению</string>
+    <string name="routines_ip_regex_hint">Регулярное выражение (напр., ^192\\.168\\.)</string>
+    <string name="routines_http_ignore_ssl">Игнорировать ошибки SSL-сертификата</string>
+    <string name="routines_http_require_validated">Требовать проверенный интернет</string>
+    <string name="routines_http_require_validated_summary">Отключите, чтобы разрешить вход на captive-порталы</string>
     <plurals name="routines_imported_count">
-        <item quantity="one">Imported %1$d routine</item>
-        <item quantity="few">Imported %1$d routines</item>
-        <item quantity="many">Imported %1$d routines</item>
-        <item quantity="other">Imported %1$d routines</item>
+        <item quantity="one">Импортирован %1$d сценарий</item>
+        <item quantity="few">Импортировано %1$d сценария</item>
+        <item quantity="many">Импортировано %1$d сценариев</item>
+        <item quantity="other">Импортировано %1$d сценария</item>
     </plurals>
     <plurals name="routines_exported_count">
-        <item quantity="one">Exported %1$d routine</item>
-        <item quantity="few">Exported %1$d routines</item>
-        <item quantity="many">Exported %1$d routines</item>
-        <item quantity="other">Exported %1$d routines</item>
+        <item quantity="one">Экспортирован %1$d сценарий</item>
+        <item quantity="few">Экспортировано %1$d сценария</item>
+        <item quantity="many">Экспортировано %1$d сценариев</item>
+        <item quantity="other">Экспортировано %1$d сценария</item>
     </plurals>
-    <string name="ax_bravia_engine">Движок оси</string>
-    <string name="ax_bravia_engine_summary">Улучшение цвета и заточение</string>
-    <string name="ax_bravia_engine_mode">Расширенный режим</string>
-    <string name="ax_bravia_engine_off">Отключены</string>
+    <string name="ax_bravia_engine">AxBravia Engine</string>
+    <string name="ax_bravia_engine_summary">Улучшение цвета и резкости</string>
+    <string name="ax_bravia_engine_mode">Режим улучшения</string>
+    <string name="ax_bravia_engine_off">Выкл.</string>
     <string name="ax_bravia_engine_vivid">Яркий</string>
     <string name="ax_bravia_engine_natural">Естественный</string>
-    <string name="ax_bravia_engine_cinema">Кинематографический</string>
+    <string name="ax_bravia_engine_cinema">Кино</string>
+
     <plurals name="max_apps_selected">
-        <item quantity="one">Вы можете выбрать до %1$d приложения</item>
-        <item quantity="few">You can select up to %1$d apps</item>
-        <item quantity="many">You can select up to %1$d apps</item>
-        <item quantity="other">You can select up to %1$d apps</item>
+        <item quantity="one">Можно выбрать не более %1$d приложения</item>
+        <item quantity="few">Можно выбрать не более %1$d приложений</item>
+        <item quantity="many">Можно выбрать не более %1$d приложений</item>
+        <item quantity="other">Можно выбрать не более %1$d приложения</item>
     </plurals>
+
     <!-- Search Keywords -->
-    <string name="keywords_edge_light">Край, свет, уведомления, свечение, пульсация</string>
-    <string name="keywords_media_art">медиа-арт, экран блокировки, альбом, обложка, размытие</string>
-    <string name="keywords_pulse">пульс, аудио, визуализатор, панель навигации</string>
-    <string name="keywords_aod">AOD, всегда включен, режим Doze, расписание</string>
+    <string name="keywords_edge_light">подсветка краёв, уведомления, свечение, пульс</string>
+    <string name="keywords_media_art">обложка, экран блокировки, альбом, размытие</string>
+    <string name="keywords_pulse">пульс, аудио, визуализатор, навбар</string>
+    <string name="keywords_aod">aod, always-on, спящий режим, расписание</string>
     <string name="keywords_ui_features">строка состояния, динамическая панель</string>
-    <string name="keywords_sound">громкость для каждого приложения</string>
-    <string name="keywords_gestures">Жесты, жесты встряхивания, три пальца</string>
-    <string name="keywords_pcmode">ПК режим, рабочий стол</string>
-    <string name="keywords_performance">режим производительности, ускорение, управление частотой</string>
-    <string name="keywords_trickystore">Trickystore, кейбокс, аттестация, подмена, подделка загрузчика</string>
-    <string name="keywords_playintegrityfix">Play Integrity Fix, SafetyNet, отпечаток, pif.json, подмена Google Photos, сертификация</string>
-    <string name="keywords_gamespoofing">app spoofing, game spoofing, gaming, high fps, unlock, device spoof</string>
-    <string name="keywords_appspoofing">app spoofing, game spoofing, gaming, high fps, unlock, device spoof</string>
-    <string name="keywords_routines">routines, automation, automation trigger, auto action, tasker</string>
-    <string name="keywords_background_manager">background manager, freeze, app freezer, limits</string>
-    <string name="keywords_bravia">bravia engine, display engine, color enhancement, image, video quality, sharpening, vivid</string>
-    <string name="keywords_dynamic_bar">dynamic bar, dynamic island, status bar chip, live activities, events, notification chip</string>
-    <string name="keywords_essentials">essentials, quicklook, lockscreen quick look, essential notifications, disable window secure flag</string>
-    <string name="keywords_multitasking">multitasking, sidebar, pc mode</string>
-    <string name="keywords_themes">themes, theme store, icons, shapes, styles, waveforms</string>
-    <string name="keywords_gamespace">gamespace, gaming mode, gaming overlay, game booster</string>
-    <string name="keywords_diagnostics">diagnostics, hardware info, battery stats, battery monitoring, cpu info, memory info, axdiagnostics</string>
-    <string name="keywords_dual_apps">dual apps, clone, parallel space, second space, accounts, clone app, app cloner</string>
-    <string name="keywords_kernel_manager">диспетчер ядра, частота cpu, частота gpu, режим, настройка, overclock, underclock</string>
-    <string name="keywords_ram_plus">ram plus, swap, zram, virtual ram, virtual memory, memory expansion</string>
-    <string name="keywords_app_optimization">оптимизация приложений, odex, ускорение, dexopt, скорость запуска, предварительная компиляция</string>
+    <string name="keywords_sound">громкость приложений, мультиаудио</string>
+    <string name="keywords_gestures">жесты, встряхивание, три пальца</string>
+    <string name="keywords_pcmode">режим пк, рабочий стол</string>
+    <string name="keywords_performance">режим производительности, буст, управление частотой</string>
+    <string name="keywords_trickystore">trickystore, keybox, аттестация, спуфинг, загрузчик</string>
+    <string name="keywords_playintegrityfix">play integrity fix, safety net, отпечаток, pif, фото, сертификация</string>
+    <string name="keywords_gamespoofing">спуфинг приложений, спуфинг игр, игры, высокий fps, разблокировка, устройство</string>
+    <string name="keywords_appspoofing">спуфинг приложений, спуфинг игр, игры, высокий fps, разблокировка, устройство</string>
+    <string name="keywords_routines">сценарии, автоматизация, триггер, автодействие, tasker</string>
+    <string name="keywords_background_manager">менеджер фона, заморозка, заморозка приложений, лимиты</string>
+    <string name="keywords_bravia">bravia engine, дисплей, улучшение цвета, изображение, видео, резкость, насыщенность</string>
+    <string name="keywords_dynamic_bar">динамическая панель, dynamic island, индикатор строки состояния, события, уведомления</string>
+    <string name="keywords_essentials">важное, quicklook, быстрый просмотр экрана блокировки, важные уведомления, важные контакты, флаг защиты окна</string>
+    <string name="keywords_multitasking">многозадачность, боковая панель, режим пк</string>
+    <string name="keywords_themes">темы, магазин тем, значки, формы, стили, волны</string>
+    <string name="keywords_gamespace">gamespace, игровой режим, оверлей, ускорение игр</string>
+    <string name="keywords_diagnostics">диагностика, железо, батарея, мониторинг, процессор, память, axdiagnostics</string>
+    <string name="keywords_dual_apps">клонирование приложений, параллельное пространство, второе пространство, аккаунты</string>
+    <string name="keywords_kernel_manager">менеджер ядра, частота cpu, частота gpu, планировщик, разгон, андервольт</string>
+    <string name="keywords_ram_plus">ram plus, своп, zram, виртуальная оперативная память, расширение памяти</string>
+    <string name="keywords_app_optimization">оптимизация приложений, odex, ускорение, dexopt, скорость запуска</string>
+
+    <string name="device_extras_title">Функции устройства</string>
+    <string name="device_extras_summary">Аппаратные и специфичные для устройства настройки</string>
 </resources>

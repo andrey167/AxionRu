@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AxFreeForm</string>
+
+    <string name="sidebar_title">Боковая панель</string>
+    <string name="sidebar_subtitle">Быстрый доступ к приложениям, инструментам и контактам в плавающих окнах</string>
+    <string name="sidebar_enable_switch">Использовать боковую панель</string>
+    <string name="sidebar_customize_title">Ярлыки</string>
+    <string name="sidebar_customize_subtitle">Приложения, инструменты и контакты на панели</string>
+
+    <string name="settings_more">Дополнительные настройки</string>
+    <string name="settings_more_subtitle">Режим запуска окон, уведомления и жесты</string>
+    <string name="settings_group_sidebar">Боковая панель</string>
+    <string name="settings_group_windows">Плавающие окна</string>
+    <string name="settings_group_guide">Жесты</string>
+    <string name="sidebar_pinned_count_summary">Закреплено: %1$d из %2$d</string>
+    <string name="pinned_shortcuts_title">Закреплённые</string>
+    <string name="pinned_shortcuts_empty">Выберите приложения, инструменты или контакты ниже, чтобы закрепить их</string>
+    <string name="allow_contacts_permission">Разрешить доступ к контактам</string>
+    <string name="no_matching_items">Совпадений нет</string>
+
+    <string name="settings_open_app_mode">Открывать приложения в</string>
+    <string name="settings_open_app_freeform">Плавающем окне</string>
+    <string name="settings_open_app_freeform_desc">Запускать приложения с боковой панели в плавающем окне</string>
+    <string name="settings_open_app_fullscreen">Полноэкранном режиме</string>
+    <string name="settings_open_app_fullscreen_desc">Запускать приложения с боковой панели во весь экран</string>
+    <string name="settings_open_app_bubble">Пузыре</string>
+    <string name="settings_open_app_bubble_desc">Запускать приложения с боковой панели в виде плавающего пузыря</string>
+
+    <string name="settings_hun_freeform_title">Плавающее окно для уведомлений</string>
+    <string name="settings_hun_freeform_summary">Открывать всплывающие уведомления в плавающем окне</string>
+    <string name="settings_recent_apps_title">Недавние приложения</string>
+    <string name="settings_recent_apps_summary">Показывать недавно использованные приложения на боковой панели</string>
+    <string name="settings_gesture_vibration_title">Виброотклик</string>
+    <string name="settings_gesture_vibration_summary">Вибрация при свайпе с края и привязке окна</string>
+    <string name="settings_power_double_tap_title">Двойное нажатие питания</string>
+    <string name="settings_power_double_tap_summary">Переключать боковую панель двойным нажатием кнопки питания</string>
+    <string name="settings_hide_in_game_title">Скрывать в GameSpace</string>
+    <string name="settings_hide_in_game_summary">Скрывать боковую ручку во время игр</string>
+    <string name="settings_concise_caption_title">Минимальная верхняя ручка</string>
+    <string name="settings_concise_caption_summary">Показывать только верхнюю полосу ручки вместо компактной панели управления</string>
+    <string name="settings_auto_mini_outside_title">Автосворачивание при нажатии вне окна</string>
+    <string name="settings_auto_mini_outside_summary">Сворачивать в мини-окно в углу при нажатии снаружи</string>
+    <string name="settings_lock_pill_title">Закрепить положение ручки</string>
+    <string name="settings_lock_pill_summary">Запретить перемещение боковой ручки при долгом нажатии</string>
+
+    <string name="tab_apps">Приложения</string>
+    <string name="tab_tools">Инструменты</string>
+    <string name="tab_contacts">Контакты</string>
+    <string name="selected_shortcuts_header">Закреплено (%1$d/%2$d)</string>
+    <string name="shortcuts_limit_reached">Можно закрепить не более %1$d ярлыков</string>
+
+    <string name="tool_screenshot">Снимок экрана</string>
+    <string name="tool_partial_screenshot">Частичный снимок экрана</string>
+    <string name="tool_translate">Переводчик</string>
+    <string name="tool_screen_record">Запись экрана</string>
+    <string name="tool_switch_last_app">Прошлое приложение</string>
+    <string name="tool_recent_calls">Недавние вызовы</string>
+    <string name="tool_home">Домой</string>
+    <string name="tool_settings">Настройки</string>
+    <string name="tool_all_apps">Все приложения</string>
+
+    <string name="button_learn_more">Жесты</string>
+    <string name="button_learn_more_subtitle">Открытие, изменение размера, мини-окно и скрытие у края</string>
+    <string name="tryout_step_1_title">Открытие плавающих окон</string>
+    <string name="tryout_step_1_desc">Проведите от боковой ручки, перетащите значок с боковой панели или потяните вниз приложение в недавних.</string>
+    <string name="tryout_step_2_title">Управление окном</string>
+    <string name="tryout_step_2_desc">Нажмите на верхнюю ручку для перехода в полноэкранный режим, разделение экрана, обмен окнами, мини-окно, пузырь или закрытие.</string>
+    <string name="tryout_step_3_title">Угловое мини-окно и скрытие у края</string>
+    <string name="tryout_step_3_desc">Перетащите в любой угол для мини-окна, к нижнему краю — для полного экрана или сдвиньте за боковой край, чтобы скрыть.</string>
+
+    <string name="freeform_window_back">Назад</string>
+    <string name="freeform_window_menu">Действия с окном</string>
+    <string name="freeform_window_minimize">Свернуть</string>
+    <string name="freeform_window_fullscreen">Во весь экран</string>
+    <string name="freeform_window_close">Закрыть</string>
+    <string name="freeform_window_fill_screen">Заполнить экран</string>
+    <string name="freeform_window_left_half">Левая половина</string>
+    <string name="freeform_window_right_half">Правая половина</string>
+    <string name="freeform_window_open_fullscreen">Во весь экран</string>
+    <string name="freeform_window_mini">Мини-окно</string>
+    <string name="freeform_floating_window">Плавающее окно</string>
+    <string name="freeform_window_split">Разделение экрана</string>
+    <string name="freeform_split_select_app">Разделение экрана</string>
+    <string name="freeform_window_swap">Поменять местами</string>
+    <string name="freeform_release_to_fullscreen">Во весь экран</string>
+    <string name="remove_zone_Hint">Закрыть</string>
+    <string name="freeform_drop_to_share">Перетащите, чтобы поделиться</string>
+    <string name="sidebar_drop_to_float">Перетащите на приложение, чтобы открыть</string>
+    <string name="search_shortcuts_hint">Поиск приложений, инструментов или контактов</string>
+    <string name="search_apps_hint">Поиск приложений</string>
+</resources>
